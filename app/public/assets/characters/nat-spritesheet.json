@@ -1,0 +1,317 @@
+{
+  "source": "nat-sprite-source.gif",
+  "frameWidth": 64,
+  "frameHeight": 80,
+  "columns": 4,
+  "rows": 4,
+  "sheetSize": [
+    256,
+    320
+  ],
+  "directionRowMap": {
+    "down": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "right": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "left": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "up": [
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "idleFrames": {
+    "down": 0,
+    "right": 4,
+    "left": 8,
+    "up": 12
+  },
+  "frames": [
+    {
+      "index": 0,
+      "direction": "down",
+      "pose": "idle",
+      "row": 0,
+      "col": 0,
+      "source_bbox": [
+        185,
+        14,
+        324,
+        281
+      ],
+      "placed_size": [
+        39,
+        74
+      ]
+    },
+    {
+      "index": 1,
+      "direction": "down",
+      "pose": "walk_1",
+      "row": 0,
+      "col": 1,
+      "source_bbox": [
+        132,
+        13,
+        271,
+        279
+      ],
+      "placed_size": [
+        39,
+        74
+      ]
+    },
+    {
+      "index": 2,
+      "direction": "down",
+      "pose": "walk_2",
+      "row": 0,
+      "col": 2,
+      "source_bbox": [
+        76,
+        14,
+        215,
+        274
+      ],
+      "placed_size": [
+        39,
+        72
+      ]
+    },
+    {
+      "index": 3,
+      "direction": "down",
+      "pose": "walk_3",
+      "row": 0,
+      "col": 3,
+      "source_bbox": [
+        25,
+        14,
+        160,
+        276
+      ],
+      "placed_size": [
+        37,
+        73
+      ]
+    },
+    {
+      "index": 4,
+      "direction": "right",
+      "pose": "idle",
+      "row": 1,
+      "col": 0,
+      "source_bbox": [
+        186,
+        20,
+        312,
+        273
+      ],
+      "placed_size": [
+        35,
+        70
+      ]
+    },
+    {
+      "index": 5,
+      "direction": "right",
+      "pose": "walk_1",
+      "row": 1,
+      "col": 1,
+      "source_bbox": [
+        130,
+        17,
+        256,
+        269
+      ],
+      "placed_size": [
+        35,
+        70
+      ]
+    },
+    {
+      "index": 6,
+      "direction": "right",
+      "pose": "walk_2",
+      "row": 1,
+      "col": 2,
+      "source_bbox": [
+        75,
+        17,
+        201,
+        273
+      ],
+      "placed_size": [
+        35,
+        71
+      ]
+    },
+    {
+      "index": 7,
+      "direction": "right",
+      "pose": "walk_3",
+      "row": 1,
+      "col": 3,
+      "source_bbox": [
+        19,
+        17,
+        147,
+        273
+      ],
+      "placed_size": [
+        35,
+        71
+      ]
+    },
+    {
+      "index": 8,
+      "direction": "left",
+      "pose": "idle",
+      "row": 2,
+      "col": 0,
+      "source_bbox": [
+        192,
+        16,
+        319,
+        273
+      ],
+      "placed_size": [
+        35,
+        71
+      ]
+    },
+    {
+      "index": 9,
+      "direction": "left",
+      "pose": "walk_1",
+      "row": 2,
+      "col": 1,
+      "source_bbox": [
+        137,
+        16,
+        265,
+        268
+      ],
+      "placed_size": [
+        35,
+        70
+      ]
+    },
+    {
+      "index": 10,
+      "direction": "left",
+      "pose": "walk_2",
+      "row": 2,
+      "col": 2,
+      "source_bbox": [
+        82,
+        14,
+        211,
+        273
+      ],
+      "placed_size": [
+        36,
+        72
+      ]
+    },
+    {
+      "index": 11,
+      "direction": "left",
+      "pose": "walk_3",
+      "row": 2,
+      "col": 3,
+      "source_bbox": [
+        28,
+        17,
+        156,
+        274
+      ],
+      "placed_size": [
+        35,
+        71
+      ]
+    },
+    {
+      "index": 12,
+      "direction": "up",
+      "pose": "idle",
+      "row": 3,
+      "col": 0,
+      "source_bbox": [
+        186,
+        13,
+        316,
+        273
+      ],
+      "placed_size": [
+        36,
+        72
+      ]
+    },
+    {
+      "index": 13,
+      "direction": "up",
+      "pose": "walk_1",
+      "row": 3,
+      "col": 1,
+      "source_bbox": [
+        135,
+        13,
+        264,
+        267
+      ],
+      "placed_size": [
+        36,
+        70
+      ]
+    },
+    {
+      "index": 14,
+      "direction": "up",
+      "pose": "walk_2",
+      "row": 3,
+      "col": 2,
+      "source_bbox": [
+        81,
+        12,
+        209,
+        263
+      ],
+      "placed_size": [
+        35,
+        70
+      ]
+    },
+    {
+      "index": 15,
+      "direction": "up",
+      "pose": "walk_3",
+      "row": 3,
+      "col": 3,
+      "source_bbox": [
+        26,
+        12,
+        157,
+        264
+      ],
+      "placed_size": [
+        36,
+        70
+      ]
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "npc-engineer": {
+    "source": "raw/01-engineer-goggles.png",
+    "sheet": "npc-engineer.png",
+    "frameWidth": 64,
+    "frameHeight": 80,
+    "rowBands": [
+      [
+        14,
+        133
+      ],
+      [
+        139,
+        246
+      ],
+      [
+        255,
+        362
+      ],
+      [
+        375,
+        491
+      ]
+    ],
+    "directionRowMap": {
+      "down": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "right": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "left": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "up": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    "idleFrames": {
+      "down": 0,
+      "right": 4,
+      "left": 8,
+      "up": 12
+    }
+  },
+  "npc-photographer": {
+    "source": "raw/02-photographer.png",
+    "sheet": "npc-photographer.png",
+    "frameWidth": 64,
+    "frameHeight": 80,
+    "rowBands": [
+      [
+        10,
+        134
+      ],
+      [
+        139,
+        249
+      ],
+      [
+        257,
+        365
+      ],
+      [
+        375,
+        493
+      ]
+    ],
+    "directionRowMap": {
+      "down": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "right": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "left": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "up": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    "idleFrames": {
+      "down": 0,
+      "right": 4,
+      "left": 8,
+      "up": 12
+    }
+  },
+  "npc-student": {
+    "source": "raw/03-student-glasses.png",
+    "sheet": "npc-student.png",
+    "frameWidth": 64,
+    "frameHeight": 80,
+    "rowBands": [
+      [
+        13,
+        133
+      ],
+      [
+        138,
+        247
+      ],
+      [
+        255,
+        365
+      ],
+      [
+        375,
+        492
+      ]
+    ],
+    "directionRowMap": {
+      "down": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "right": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "left": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "up": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    "idleFrames": {
+      "down": 0,
+      "right": 4,
+      "left": 8,
+      "up": 12
+    }
+  },
+  "npc-shopkeeper": {
+    "source": "raw/04-shopkeeper.png",
+    "sheet": "npc-shopkeeper.png",
+    "frameWidth": 64,
+    "frameHeight": 80,
+    "rowBands": [
+      [
+        20,
+        137
+      ],
+      [
+        142,
+        255
+      ],
+      [
+        259,
+        368
+      ],
+      [
+        382,
+        497
+      ]
+    ],
+    "directionRowMap": {
+      "down": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "right": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "left": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "up": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    "idleFrames": {
+      "down": 0,
+      "right": 4,
+      "left": 8,
+      "up": 12
+    }
+  },
+  "npc-media": {
+    "source": "raw/05-media-student.png",
+    "sheet": "npc-media.png",
+    "frameWidth": 64,
+    "frameHeight": 80,
+    "rowBands": [
+      [
+        17,
+        138
+      ],
+      [
+        143,
+        255
+      ],
+      [
+        259,
+        372
+      ],
+      [
+        383,
+        497
+      ]
+    ],
+    "directionRowMap": {
+      "down": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "right": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "left": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "up": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    "idleFrames": {
+      "down": 0,
+      "right": 4,
+      "left": 8,
+      "up": 12
+    }
+  },
+  "npc-gardener": {
+    "source": "raw/06-gardener.png",
+    "sheet": "npc-gardener.png",
+    "frameWidth": 64,
+    "frameHeight": 80,
+    "rowBands": [
+      [
+        17,
+        135
+      ],
+      [
+        142,
+        252
+      ],
+      [
+        261,
+        370
+      ],
+      [
+        382,
+        496
+      ]
+    ],
+    "directionRowMap": {
+      "down": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "right": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "left": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "up": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    "idleFrames": {
+      "down": 0,
+      "right": 4,
+      "left": 8,
+      "up": 12
+    }
+  }
+}
